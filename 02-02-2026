@@ -1,0 +1,92 @@
+Daily tasks
+
+
+my next actions:
+- resume optimisation  by putting experienced projects and everything
+- single complex project
+linkedin optimisation
+- showcase proof of work
+- apply jobs strategically
+- networking
+- referral engine
+- consistency
+
+
+
+Payment Integration System
+
+=============================
+- Validation System
+	validation Framework
+	validation Rules
+
+- Stripe Payment Integration
+	PSP
+	RestAPIs
+- Spring Boot & Microservices Project.
+
+prerequisite
+-strong core java knowledge. MUST have.
+-good to have
+	jdbc - 1 jdbc requrement- java to working with DB. SQL/NOSQL
+	jar, dependency, how 1 application, can use another lib to work.
+	-1 web app (servlet, jsp, webapp)
+		apis, postman, port, server(tomcat), deploy your app in server
+
+==========================
+core 
+framework 
+	spring boot
+		core knowledge needed about spring & spring boot other framework concepts, you need to learn parallel -TODO
+
+Project-done
+	microservices-done
+coding 
+	in project-done
+	dsa-TODO
+
+Communication 
+	demo - practically explainyour coding which you have done in the projet. Share your screen and explain your coding, execute the project. Recorded and share the recording link for review.
+
+- All todo things
+Consistency -TODO
+
+Payment System
+
+1. Merchant offers product/service.
+2.Merchant expects end customer to come to checkout/cart page and make payment to get the product/service.
+3. Its merchant responsibility to give as many payment options as possible on the checkout page, so end customer can successfully complete the payment. Payment options include, card, netbanking, upi, etc.,
+4. In order to give so many payment options, merchant system should integrate with multiple destination payment option systems.(payment providers)
+5. Its not just about coding & integrating, its about regulation & compliance. Audit.
+6. This is a lot of work and time. and merchant needs to focus primarily on his/her business, product or service. So ease of payment is needed.
+7. In the market, PSP(Payment Service Provider) has emerged whicj offers multiple options, and multiple functionalities.
+8. As a merchant if you integrate with only one psp, your end customer can make payments with all the payment options provided by that psp.
+9. Merchant don't have to integrate the end provider(payment option)systems one by one.
+
+==================================
+merchant to integrate with PSP(Stripe, Paypal, Trustly,..etc.,)and get all payment options.No need to 1 by 1 integrate
+=======================
+
+10. To integrate stripe, the dev team needs to understand stripe integration document
+https://docs.stripe.com/payments/checkout/how-checkout-works
+
+11. Merchant System is a microservice based system. Where for specific functionality/business function we create a separate service(separate project, which runs independently).
+
+12. As we integrate PSP(Stripe) into merchant system, we need to create separate microservices for those integration. stripe -provider-service microservice.
+
+13.in future we might have to integrate more payment options, which are not offered by stripe directly. May be we need to directly integrate with those payment systems. so another payment microservice will be needed.
+
+14. In future, it might be possible that stripe pricing might affect us, or anything can go wrong, so we might have to switch to other psps. other gateway or direct card processors, so more and more payment microservices will be needed.
+
+15. if we keep adding more payment microservices, as part of the merchant system itself, it will start adding more payment complexity to their system. Every integration needs new coding, testing,...
+
+16. How about we form a separate payment team which deals with payment integration only.
+
+17. Payment integration system, needs from architectural perspective.
+	-if more and more payments options are coming for getting integrated, then what is the right way to build the system.
+	-how we should ensure merchant system to payment system integration is standard.. for every new psp integration, they should not have big change on merchant.
+	-security in communication
+
+18. we need a payment integration system. A separate team, which does coding on payment projects. 
+
+
